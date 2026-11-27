@@ -1,0 +1,401 @@
+[
+  {
+    "id": 1,
+    "term": "Pookie",
+    "category": "Pet Names & Affection",
+    "reaction": "Cute / Wholesome",
+    "meaning": "An endearing, playful nickname for a partner, crush, or best friend.",
+    "example": "Did you eat lunch yet, pookie?"
+  },
+  {
+    "id": 2,
+    "term": "Cutie",
+    "category": "Pet Names & Affection",
+    "reaction": "Cute / Wholesome",
+    "meaning": "An overly cute, affectionate nickname used playfully for someone adorable.",
+    "example": "Look at you all dressed up, cutie patootie."
+  },
+  {
+    "id": 3,
+    "term": "Bae",
+    "category": "Pet Names & Affection",
+    "reaction": "Romantic",
+    "meaning": "Acronym for 'Before Anyone Else' or short for baby; a classic term for a partner.",
+    "example": "Date night with bae tonight."
+  },
+  {
+    "id": 4,
+    "term": "Boo",
+    "category": "Pet Names & Affection",
+    "reaction": "Romantic",
+    "meaning": "A casual, affectionate nickname for a boyfriend, girlfriend, or crush.",
+    "example": "I'm on my way to pick up my boo."
+  },
+  {
+    "id": 5,
+    "term": "Shawty",
+    "category": "Pet Names & Affection",
+    "reaction": "Flirty",
+    "meaning": "Slang for an attractive person or romantic interest.",
+    "example": "Shawty looked incredible at the party."
+  },
+  {
+    "id": 6,
+    "term": "Rizz",
+    "category": "Flirting & Attraction",
+    "reaction": "Impressed / Playful",
+    "meaning": "Short for charisma; the skill of charming or flirting effortlessly.",
+    "example": "W rizz! That pickup line actually worked."
+  },
+  {
+    "id": 7,
+    "term": "Unspoken Rizz",
+    "category": "Flirting & Attraction",
+    "reaction": "Impressed / Playful",
+    "meaning": "Attracting someone purely through confidence, looks, or vibe without saying a word.",
+    "example": "He just stood there smiling and got her number—pure unspoken rizz."
+  },
+  {
+    "id": 8,
+    "term": "Simp",
+    "category": "Flirting & Attraction",
+    "reaction": "Teasing",
+    "meaning": "Someone who does way too much for a crush without getting equal effort back.",
+    "example": "He bought her concert tickets after one text—ultimate simp."
+  },
+  {
+    "id": 9,
+    "term": "Down Bad",
+    "category": "Flirting & Attraction",
+    "reaction": "Desperate / Dramatic",
+    "meaning": "Being hopelessly infatuated with someone to the point of losing chill.",
+    "example": "He liked her photo from 2019; he is down bad."
+  },
+  {
+    "id": 10,
+    "term": "Delulu",
+    "category": "Flirting & Attraction",
+    "reaction": "Funny / Dramatic",
+    "meaning": "Short for delusional; playfully over-romanticizing tiny signs from a crush.",
+    "example": "He held the door open for me, so I'm being delulu and picking wedding colors."
+  },
+  {
+    "id": 11,
+    "term": "Ship",
+    "category": "Flirting & Attraction",
+    "reaction": "Excited / Supportive",
+    "meaning": "Short for relationship; rooting for two people to get together.",
+    "example": "The chemistry between you two is unreal, I ship it."
+  },
+  {
+    "id": 12,
+    "term": "Catching Feelings",
+    "category": "Relationship Stages",
+    "reaction": "Vulnerable",
+    "meaning": "Developing unexpected romantic emotions for someone you meant to keep casual.",
+    "example": "We agreed to keep it casual, but I think I'm catching feelings."
+  },
+  {
+    "id": 13,
+    "term": "Talking Stage",
+    "category": "Relationship Stages",
+    "reaction": "Excited / Nervous",
+    "meaning": "The early phase of texting, flirting, and hanging out before officially dating.",
+    "example": "We've been in the talking stage for three weeks now."
+  },
+  {
+    "id": 14,
+    "term": "Situationship",
+    "category": "Relationship Stages",
+    "reaction": "Confused / Frustrated",
+    "meaning": "A romantic dynamic that feels like a relationship but lacks a clear label or commitment.",
+    "example": "We act like a couple, but he won't define this situationship."
+  },
+  {
+    "id": 15,
+    "term": "Cuffing Season",
+    "category": "Relationship Stages",
+    "reaction": "Cozy / Playful",
+    "meaning": "Fall and winter months when single people look to settle into a cozy relationship.",
+    "example": "It's getting cold outside—cuffing season has officially started."
+  },
+  {
+    "id": 16,
+    "term": "Sneaky Link",
+    "category": "Relationship Stages",
+    "reaction": "Secretive",
+    "meaning": "A secret romantic or physical meetup that you keep hidden from friends and social media.",
+    "example": "She left the party early to meet up with her sneaky link."
+  },
+  {
+    "id": 17,
+    "term": "Soft Launch",
+    "category": "Social Media & Couples",
+    "reaction": "Subtle / Mysterious",
+    "meaning": "Posting a subtle clue on social media (like a hand or two coffee cups) to hint you're dating someone.",
+    "example": "That dinner photo with a mysterious watch in the corner is a classic soft launch."
+  },
+  {
+    "id": 18,
+    "term": "Hard Launch",
+    "category": "Social Media & Couples",
+    "reaction": "Proud / Official",
+    "meaning": "Officially posting a clear photo and tagging your partner on social media.",
+    "example": "They waited six months before doing a hard launch on Instagram."
+  },
+  {
+    "id": 19,
+    "term": "Couple Goals",
+    "category": "Social Media & Couples",
+    "reaction": "Admiring",
+    "meaning": "A relationship dynamic so healthy, fun, or cute that others aspire to have it.",
+    "example": "They still laugh like best friends after five years—total couple goals."
+  },
+  {
+    "id": 20,
+    "term": "Golden Retriever Boyfriend",
+    "category": "Partner Archetypes",
+    "reaction": "Cute / Wholesome",
+    "meaning": "An upbeat, loyal, affectionate partner who brings joyful energy into the relationship.",
+    "example": "He greeted her at the airport with flowers and a huge grin—total golden retriever boyfriend."
+  },
+  {
+    "id": 21,
+    "term": "Black Cat Girlfriend",
+    "category": "Partner Archetypes",
+    "reaction": "Cool / Mysterious",
+    "meaning": "An independent, observant, slightly reserved partner who shows deep loyalty selectively.",
+    "example": "She’s aloof with everyone else, pure black cat girlfriend energy."
+  },
+  {
+    "id": 22,
+    "term": "Green Flag",
+    "category": "Vibe Check (Flags)",
+    "reaction": "Approving / Happy",
+    "meaning": "A healthy trait or behavior showing someone is emotionally mature and trustworthy.",
+    "example": "Apologizing without making excuses is a massive green flag."
+  },
+  {
+    "id": 23,
+    "term": "Red Flag",
+    "category": "Vibe Check (Flags)",
+    "reaction": "Warning / Suspicious",
+    "meaning": "A warning sign of toxic, controlling, or unhealthy behavior.",
+    "example": "Talking badly about every single ex is a major red flag."
+  },
+  {
+    "id": 24,
+    "term": "Beige Flag",
+    "category": "Vibe Check (Flags)",
+    "reaction": "Amused / Confused",
+    "meaning": "A harmless, bizarre quirk that isn't good or bad—just unexpectedly funny.",
+    "example": "His beige flag is naming every stray pigeon he walks past."
+  },
+  {
+    "id": 25,
+    "term": "The Ick",
+    "category": "Turn-Offs & Breakups",
+    "reaction": "Disgusted / Turned Off",
+    "meaning": "A sudden, irreversible wave of cringe or repulsion toward someone you liked.",
+    "example": "Watching him clap when the plane landed gave me the immediate ick."
+  },
+  {
+    "id": 26,
+    "term": "Ghosting",
+    "category": "Turn-Offs & Breakups",
+    "reaction": "Hurt / Shocked",
+    "meaning": "Abruptly cutting off all texts, calls, and contact without explanation.",
+    "example": "Everything seemed fine until she ghosted me out of nowhere."
+  },
+  {
+    "id": 27,
+    "term": "Zombieing",
+    "category": "Turn-Offs & Breakups",
+    "reaction": "Annoyed / Shocked",
+    "meaning": "When someone who ghosted you suddenly pops back into your DMs months later.",
+    "example": "He ghosted me in June and tried zombieing me with a 'hey' text in November."
+  },
+  {
+    "id": 28,
+    "term": "Breadcrumbing",
+    "category": "Turn-Offs & Breakups",
+    "reaction": "Frustrated",
+    "meaning": "Sending occasional, low-effort messages or story likes just to keep someone hooked.",
+    "example": "He never makes plans, he just breadcrumbs me with fire emojis."
+  },
+  {
+    "id": 29,
+    "term": "Benching",
+    "category": "Turn-Offs & Breakups",
+    "reaction": "Disappointed",
+    "meaning": "Keeping someone on standby as a backup romantic option while exploring others.",
+    "example": "Don't let her keep you benched while she dates other guys."
+  },
+  {
+    "id": 30,
+    "term": "Love Bombing",
+    "category": "Turn-Offs & Breakups",
+    "reaction": "Warning / Cautious",
+    "meaning": "Showering someone with intense praise, gifts, and future promises too fast to create dependency.",
+    "example": "Planning a vacation on the first date felt like heavy love bombing."
+  },
+  {
+    "id": 31,
+    "term": "Orbiting",
+    "category": "Turn-Offs & Breakups",
+    "reaction": "Confused",
+    "meaning": "Cutting off direct communication with someone while still watching all their social media stories.",
+    "example": "We haven't spoken in months, yet he's always the first to view my story—classic orbiting."
+  },
+  {
+    "id": 32,
+    "term": "Slow Fade",
+    "category": "Turn-Offs & Breakups",
+    "reaction": "Sad / Resigned",
+    "meaning": "Gradually taking longer to reply and canceling plans until a relationship quietly ends.",
+    "example": "Instead of breaking up directly, he gave me the slow fade."
+  },
+  {
+    "id": 33,
+    "term": "Bestie",
+    "category": "Friendship & Loyalty",
+    "reaction": "Warm / Supportive",
+    "meaning": "Best friend; also used casually as a friendly hype term for peers.",
+    "example": "You totally nailed that presentation, bestie!"
+  },
+  {
+    "id": 34,
+    "term": "Day One",
+    "category": "Friendship & Loyalty",
+    "reaction": "Loyal / Grateful"
+  },
+  {
+"id": 35,
+"term": "Ride or Die",
+"category": "Friendship & Loyalty",
+"reaction": "Loyal / Fierce",
+"meaning": "A friend or partner who stands by you through every crisis without hesitation.",
+"example": "He helped me move apartments in the pouring rain—true ride or die."
+},
+{
+"id": 36,
+"term": "Platonic Soulmate",
+"category": "Friendship & Loyalty",
+"reaction": "Deeply Affectionate",
+"meaning": "A non-romantic best friend who understands you on a deep soul level.",
+"example": "We finish each other's sentences; she's my platonic soulmate."
+},
+{
+"id": 37,
+"term": "Work Wife / Work Husband",
+"category": "Friendship & Loyalty",
+"reaction": "Playful / Relatable",
+"meaning": "A close platonic coworker you rely on to survive the workday.",
+"example": "My work bestie always grabs me an extra coffee before morning meetings."
+},
+{
+"id": 38,
+"term": "Main Character Energy",
+"category": "Hype & Compliments",
+"reaction": "Hyped / Confident",
+"meaning": "Radiating confidence, style, and charisma like the star of a movie.",
+"example": "Walking down the street with headphones on gave main character energy."
+},
+{
+"id": 39,
+"term": "Ate / Left No Crumbs",
+"category": "Hype & Compliments",
+"reaction": "Hyped / Impressed",
+"meaning": "Complimenting a friend or partner for pulling off an outfit, look, or moment flawlessly.",
+"example": "You wore that dress and left no crumbs!"
+},
+{
+"id": 40,
+"term": "Slay",
+"category": "Hype & Compliments",
+"reaction": "Hyped / Supportive",
+"meaning": "To do something exceptionally well or look amazing.",
+"example": "Go get that promotion, slay!"
+},
+{
+"id": 41,
+"term": "Serving",
+"category": "Hype & Compliments",
+"reaction": "Admiring",
+"meaning": "Delivering incredible style, attitude, or confidence.",
+"example": "Look at you serving looks on a Tuesday."
+},
+{
+"id": 42,
+"term": "Valid",
+"category": "Friendship & Support",
+"reaction": "Validating / Empathetic",
+"meaning": "Confirming that a friend's feelings, opinions, or choices make total sense.",
+"example": "You’re exhausted after finals week—wanting to stay in is completely valid."
+},
+{
+"id": 43,
+"term": "Real One",
+"category": "Friendship & Loyalty",
+"reaction": "Respectful / Grateful",
+"meaning": "An authentic, trustworthy friend who never fakes loyalty.",
+"example": "Thanks for checking in on me today, you're a real one."
+},
+{
+"id": 44,
+"term": "No Cap",
+"category": "Communication & Reactions",
+"reaction": "Sincere / Honest",
+"meaning": "'No lie' or 'for real'; used to emphasize honesty with friends or a partner.",
+"example": "You're honestly the funniest person I know, no cap."
+},
+{
+"id": 45,
+"term": "Bet",
+"category": "Communication & Reactions",
+"reaction": "Agreeable / Chill",
+"meaning": "'Okay,' 'sounds good,' or 'I agree' when making plans with friends.",
+"example": "Meet at 7? Bet."
+},
+{
+"id": 46,
+"term": "Spill the Tea",
+"category": "Communication & Reactions",
+"reaction": "Curious / Excited",
+"meaning": "Asking a friend to share the latest gossip or relationship update.",
+"example": "How did your date go last night? Spill the tea!"
+},
+{
+"id": 47,
+"term": "Vibe Check",
+"category": "Communication & Reactions",
+"reaction": "Check-in / Playful",
+"meaning": "Checking in on a friend's mood or testing if someone matches your energy.",
+"example": "Just texting for a quick vibe check—how's your week going?"
+},
+{
+"id": 48,
+"term": "Gatekeeping",
+"category": "Friendship Drama",
+"reaction": "Playfully Annoyed",
+"meaning": "Refusing to share where you got an outfit, hangout spot, or good advice with friends.",
+"example": "Stop gatekeeping that skincare brand and tell me what it is!"
+},
+{
+"id": 49,
+"term": "Frenemy",
+"category": "Friendship Drama",
+"reaction": "Wary / Skeptical",
+"meaning": "Someone who acts like a friend while secretly competing with or undermining you.",
+"example": "She always gives backhanded compliments—total frenemy vibes."
+},
+{
+"id": 50,
+"term": "Touch Grass",
+"category": "Friendship Banter",
+"reaction": "Teasing / Grounding",
+"meaning": "Playfully telling a friend to log off social media and get back to reality.",
+"example": "You've been overanalyzing his Instagram likes for three hours—go touch grass."
+}
+]
+
